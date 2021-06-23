@@ -17,24 +17,24 @@ Pentry est différent des base de donnée nosql, d'ailleur ce n'est qu'un espace
 > client.connect(async function(err) {
 > * `console.log(`PantryClient est prêt.`);`
 > * `console.log(client);`
-
-> `  client.basket('carree').content(function(err,result){`
->     `if(err)throw err;`
->     `else console.log(result);`
-> `});`
+> 
+> * `  client.basket('carree').content(function(err,result){`
+> >    `if(err)throw err;`
+> >    `else console.log(result);`
+> >  `});`
 
 > * `  client.basket('carree').insert({test:"test"},function(err,result){`
-> > >     `if(err)throw err;`
-> > >     `else console.log(result);`
+> >     `if(err)throw err;`
+> >     `else console.log(result);`
 > >   `});`
 
 > * `client.basket('carree').update({test:"lol"},function(err,result){`
-> > >     `if(err)throw err;`
-> > >     `else console.log(result);`
+> >     `if(err)throw err;`
+> >     `else console.log(result);`
 > >   `});`
 
 > * `  client.basket('carree').delete(function(err,result){`
-> > > `    if(err)throw err;`
-> > > `    else console.log(result);`
-> > > `  })`
-> `});`
+> > `    if(err)throw err;`
+> > `    else console.log(result);`
+> > `  })`
+>  `});`
